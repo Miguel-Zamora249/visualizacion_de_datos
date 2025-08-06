@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Visualización del Cambio Climático</title>
+  <link rel="stylesheet" href="estilo.css" />
+</head>
+<body>
+  <main id="scrolly">
+    <!-- Introducción -->
+    <section id="introduccion" class="step">
+      <h1>Cambio Climático Global</h1>
+      <p>Explora cómo han cambiado las temperaturas en el mundo desde 1961 hasta 2019.
+      
+      </p>
+    </section>
+
+    <section class="step" id="conclusiones">
+      <div class="texto">
+        <h2 style="text-align: center;"> 📈 Objetivos</h2>
+      </div>
+      <div class="tarjeta-mensaje">
+        1. Identificar cómo ha evolucionado la temperatura global con el tiempo. <br>
+        2. Comparar el impacto del cambio climático entre distintos países.   <br>
+        3. Determinar qué países han sido más afectados por año. <br>
+        4. Visualizar el cambio de temperatura promedio por país en el mundo. <br>
+        5. Evaluar el comportamiento de la temperatura por continente. <br>
+      </div>
+    </section>
+
+  
+    <!-- 🌍 1. Temperatura global anual -->
+
+    <section class="step" id="global-anual">
+      <div class="texto">
+        <h2 class="grafico-titulo">🌎 Evolución Global</h2>
+        <p>Visualización de la temperatura media global a lo largo del tiempo.</p>
+      </div>
+      <div id="grafico-global-anual" class="contenedor-grafico"></div>
+      <div class="tarjeta-mensaje">
+        Este gráfico muestra cómo la temperatura global ha aumentado de manera constante desde 1961, confirmando el calentamiento global con su pico más alto en 2016.
+      </div>
+    </section>
+    
+
+    <!-- 📈 2. Comparación por país -->
+
+    <section class="step" id="comparacion-paises">
+        <div class="texto">
+          <h2 style="text-align: center;">🌐 Comparación de Cambio de Temperatura por País</h2>
+          <p>Selecciona hasta 3 países para comparar la evolución de la temperatura desde 1961 a 2019.</p>
+          <div style="margin-bottom: 10px;">
+            <label>País 1:</label>
+            <select id="pais1"></select>
+            <label>País 2:</label>
+            <select id="pais2"></select>
+            <label>País 3:</label>
+            <select id="pais3"></select>
+          </div>
+        </div>
+        <div id="grafico-comparacion" class="contenedor-grafico"></div>
+        <div class="tarjeta-mensaje">
+          No todos los países experimentan el cambio climático de la misma forma; algunos muestran variaciones más aceleradas.
+        </div>
+      </section>
+
+      
+
+    <!-- 🥵 3. Top países más afectados -->
+    <section class="step" id="ranking-afectados">
+        <div class="texto">
+          <h2>🥵 Países Más Afectados por Año</h2>
+          <p>Ranking de países con mayor aumento de temperatura promedio. Utiliza el selector por favor
+             para ver diferentes años.</p>
+        </div>
+        <div id="grafico-ranking" class="contenedor-grafico"></div>
+        <div class="tarjeta-mensaje">
+          Cada año, distintos países encabezan la lista de los más afectados, demostrando la variabilidad del fenómeno, como vemos en el grafico si seleccionamos un año en especifico tambien nos muestra el aumento de temperatura.
+        </div>
+      </section>
+      
+  
+
+    <!-- 🗺️ 4. Mapa mundial -->
+    
+    <section class="step" id="mapa-mundial">
+        <div class="texto" style="text-align: center;">
+          <h2>🗺️ Mapa Global del Calentamiento</h2>
+          <p>Mapa mundial con temperaturas promedio por país.</p>
+          <p style="color: white; font-size: 14px; margin-top: -5px;">
+            NOTA: Los países en gris no tienen datos disponibles para el año seleccionado.
+          </p>
+          <div class="selector-anio" style="color: white; margin-bottom: 10px; margin-top: 10px;">
+            <label for="anioRange">Año: <span id="anioSeleccionado">2019</span></label>
+            <input type="range" id="anioRange" min="1961" max="2019" value="2019" step="1" />
+          </div>
+        </div>
+      
+        <div id="grafico-mapa" class="contenedor-grafico"></div>
+        <div class="tarjeta-mensaje">
+          Una vista global permite identificar zonas críticas de calentamiento, evidenciando focos regionales de riesgo.
+        </div>
+      </section>
+      
+
+  <!-- 🌍 5. Promedio por continente -->
+<section class="step" id="continentes">
+    <div class="texto">
+      <h2>🌍 Temperatura por Continente</h2>
+      <p>Visualización comparativa de cómo se han comportado los continentes a lo largo del tiempo.</p>
+    </div>
+    <div id="filtro-lineas" style="margin: 1em 0;"></div>
+    <div id="grafico-lineas" class="contenedor-grafico" style="position: relative;"></div>
+    <div class="tarjeta-mensaje">
+      Analizar por continente permite observar tendencias regionales que podrían guiar políticas ambientales.
+    </div>
+  </section>
+  
+  <section class="step" id="conclusiones">
+    <div class="texto">
+      <h2 style="text-align: center;">🧠 Conclusiones</h2>
+    </div>
+    <div class="tarjeta-mensaje">
+      1. El planeta se está calentando progresivamente, sin retrocesos significativos en décadas recientes. <br>
+      2. Los efectos no son homogéneos: países y continentes experimentan el cambio de forma distinta. <br>
+      3. Algunas regiones se han convertido en puntos críticos donde el aumento de temperatura podría tener efectos socioeconómicos severos. <br>
+      4. Es urgente generar conciencia y acción a partir de datos claros como los visualizados en este storytelling. <br>
+    </div>
+  </section>
+
+  <!-- Librerías -->
+  <script src="librerias/d3.v7.min.js"></script>
+  <script src="librerias/scrollama.js"></script>
+
+  <!-- Archivos JS del proyecto -->
+  <script src="visualizacion.js" defer></script>
+  <script src="scroll.js" defer></script>
+</body>
+</html>  
+
+
+

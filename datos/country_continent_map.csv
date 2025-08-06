@@ -1,0 +1,284 @@
+Country,Continent
+Afghanistan,Asia
+Albania,Europe
+Algeria,Africa
+American Samoa,Oceania
+Andorra,Europe
+Angola,Africa
+Anguilla,North America
+Antarctica,Unknown
+Antigua and Barbuda,North America
+Argentina,South America
+Aruba,North America
+Australia,Oceania
+Austria,Europe
+Bahamas,North America
+Bahrain,Asia
+Bangladesh,Asia
+Barbados,North America
+Belgium-Luxembourg,Unknown
+Belize,North America
+Benin,Africa
+Bhutan,Asia
+Bolivia (Plurinational State of),Unknown
+Botswana,Africa
+Brazil,South America
+British Virgin Islands,North America
+Brunei Darussalam,Asia
+Bulgaria,Europe
+Burkina Faso,Africa
+Burundi,Africa
+Cabo Verde,Africa
+Cambodia,Asia
+Cameroon,Africa
+Canada,North America
+Cayman Islands,North America
+Central African Republic,Africa
+Chad,Africa
+Channel Islands,Unknown
+Chile,South America
+China,Asia
+"China, Hong Kong SAR",Unknown
+"China, Macao SAR",Unknown
+"China, mainland",Unknown
+"China, Taiwan Province of",Unknown
+Cocos (Keeling) Islands,Asia
+Colombia,South America
+Comoros,Africa
+Congo,Africa
+Cook Islands,Oceania
+Côte d'Ivoire,Africa
+Cuba,North America
+Cyprus,Asia
+Czechoslovakia,Unknown
+Democratic People's Republic of Korea,Asia
+Democratic Republic of the Congo,Africa
+Denmark,Europe
+Djibouti,Africa
+Dominica,North America
+Dominican Republic,North America
+Ecuador,South America
+Egypt,Africa
+El Salvador,North America
+Equatorial Guinea,Africa
+Eswatini,Africa
+Ethiopia PDR,Unknown
+Falkland Islands (Malvinas),South America
+Faroe Islands,Europe
+Fiji,Oceania
+Finland,Europe
+France,Europe
+French Guiana,South America
+French Polynesia,Oceania
+French Southern and Antarctic Territories,Unknown
+Gabon,Africa
+Gambia,Africa
+Germany,Europe
+Ghana,Africa
+Gibraltar,Europe
+Greece,Europe
+Greenland,North America
+Grenada,North America
+Guadeloupe,North America
+Guatemala,North America
+Guinea,Africa
+Guinea-Bissau,Africa
+Guyana,South America
+Haiti,North America
+Holy See,Unknown
+Honduras,North America
+Hungary,Europe
+Iceland,Europe
+India,Asia
+Indonesia,Asia
+Iran (Islamic Republic of),Unknown
+Iraq,Asia
+Ireland,Europe
+Isle of Man,Europe
+Israel,Asia
+Italy,Europe
+Jamaica,North America
+Japan,Asia
+Jordan,Asia
+Kenya,Africa
+Kiribati,Oceania
+Kuwait,Asia
+Lao People's Democratic Republic,Asia
+Lebanon,Asia
+Lesotho,Africa
+Liberia,Africa
+Libya,Africa
+Liechtenstein,Europe
+Madagascar,Africa
+Malawi,Africa
+Malaysia,Asia
+Mali,Africa
+Malta,Europe
+Martinique,North America
+Mauritania,Africa
+Mauritius,Africa
+Mayotte,Africa
+Mexico,North America
+Midway Island,Unknown
+Monaco,Europe
+Mongolia,Asia
+Montserrat,North America
+Morocco,Africa
+Mozambique,Africa
+Myanmar,Asia
+Namibia,Africa
+Nauru,Oceania
+Nepal,Asia
+Netherlands,Europe
+Netherlands Antilles (former),Unknown
+New Caledonia,Oceania
+New Zealand,Oceania
+Nicaragua,North America
+Niger,Africa
+Nigeria,Africa
+Niue,Oceania
+Norfolk Island,Oceania
+Norway,Europe
+Oman,Asia
+Pacific Islands Trust Territory,Unknown
+Pakistan,Asia
+Palestine,Asia
+Papua New Guinea,Oceania
+Paraguay,South America
+Peru,South America
+Philippines,Asia
+Pitcairn Islands,Unknown
+Poland,Europe
+Portugal,Europe
+Puerto Rico,North America
+Qatar,Asia
+Republic of Korea,Unknown
+Réunion,Africa
+Romania,Europe
+Rwanda,Africa
+"Saint Helena, Ascension and Tristan da Cunha",Africa
+Saint Kitts and Nevis,North America
+Saint Lucia,North America
+Saint Pierre and Miquelon,North America
+Saint Vincent and the Grenadines,North America
+Samoa,Oceania
+San Marino,Europe
+Sao Tome and Principe,Africa
+Saudi Arabia,Asia
+Senegal,Africa
+Seychelles,Africa
+Sierra Leone,Africa
+Singapore,Asia
+Solomon Islands,Oceania
+Somalia,Africa
+South Africa,Africa
+South Georgia and the South Sandwich Islands,South America
+Spain,Europe
+Sri Lanka,Asia
+Sudan (former),Unknown
+Suriname,South America
+Svalbard and Jan Mayen Islands,Unknown
+Sweden,Europe
+Switzerland,Europe
+Syrian Arab Republic,Asia
+Thailand,Asia
+Timor-Leste,Unknown
+Togo,Africa
+Tokelau,Oceania
+Tonga,Oceania
+Trinidad and Tobago,North America
+Tunisia,Africa
+Turkey,Asia
+Turks and Caicos Islands,North America
+Tuvalu,Oceania
+Uganda,Africa
+United Arab Emirates,Asia
+United Kingdom,Europe
+United Republic of Tanzania,Africa
+United States of America,North America
+United States Virgin Islands,North America
+Uruguay,South America
+USSR,Unknown
+Vanuatu,Oceania
+Venezuela (Bolivarian Republic of),Unknown
+Viet Nam,Asia
+Wallis and Futuna Islands,Unknown
+Western Sahara,Unknown
+Yemen,Asia
+Yugoslav SFR,Unknown
+Zambia,Africa
+Zimbabwe,Africa
+Africa,Unknown
+Eastern Africa,Unknown
+Middle Africa,Unknown
+Northern Africa,Unknown
+Southern Africa,Unknown
+Western Africa,Unknown
+Americas,Unknown
+Northern America,Unknown
+Central America,Unknown
+Caribbean,Unknown
+South America,Unknown
+Asia,Unknown
+Eastern Asia,Unknown
+Southern Asia,Unknown
+South-Eastern Asia,Unknown
+Western Asia,Unknown
+Europe,Unknown
+Eastern Europe,Unknown
+Northern Europe,Unknown
+Southern Europe,Unknown
+Western Europe,Unknown
+Oceania,Unknown
+Australia and New Zealand,Unknown
+Melanesia,Unknown
+Micronesia,Oceania
+Polynesia,Unknown
+European Union,Unknown
+Least Developed Countries,Unknown
+Land Locked Developing Countries,Unknown
+Small Island Developing States,Unknown
+Low Income Food Deficit Countries,Unknown
+Net Food Importing Developing Countries,Unknown
+Annex I countries,Unknown
+Non-Annex I countries,Unknown
+OECD,Unknown
+Maldives,Asia
+Panama,North America
+Costa Rica,North America
+Christmas Island,Asia
+Wake Island,Unknown
+Marshall Islands,Oceania
+Micronesia (Federated States of),Unknown
+Palau,Oceania
+Armenia,Asia
+Azerbaijan,Asia
+Belarus,Europe
+Bosnia and Herzegovina,Europe
+Croatia,Europe
+Estonia,Europe
+Georgia,Asia
+Kazakhstan,Asia
+Kyrgyzstan,Asia
+Latvia,Europe
+Lithuania,Europe
+North Macedonia,Europe
+Republic of Moldova,Europe
+Russian Federation,Europe
+Serbia and Montenegro,Unknown
+Slovenia,Europe
+Tajikistan,Asia
+Turkmenistan,Asia
+Ukraine,Europe
+Uzbekistan,Asia
+Central Asia,Unknown
+Czechia,Europe
+Eritrea,Africa
+Ethiopia,Africa
+Slovakia,Europe
+Belgium,Europe
+Luxembourg,Europe
+Montenegro,Europe
+Serbia,Europe
+South Sudan,Africa
+Sudan,Africa
